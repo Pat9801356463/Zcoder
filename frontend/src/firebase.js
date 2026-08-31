@@ -6,12 +6,12 @@ import { getAuth, GoogleAuthProvider } from 'firebase/auth'
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "AIzaSyBW70ki2UKYPuAFO2KjMgR5DRvJE2Mf5BQ",
-    authDomain: "zcoder-126bf.firebaseapp.com",
-    projectId: "zcoder-126bf",
-    storageBucket: "zcoder-126bf.appspot.com",
-    messagingSenderId: "1032059240900",
-    appId: "1:1032059240900:web:0d1cd6a9848a0d34a32491"
+    apiKey: "" # put your key here ,
+    authDomain: "",
+    projectId: "",
+    storageBucket: "",
+    messagingSenderId: "",
+    appId: ""
 };
 
 // Initialize Firebase
